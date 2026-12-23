@@ -29,7 +29,7 @@ The main window is split into two areas: the **left panel** with controls and th
 
 ## Examples
 <img width="1038" height="178" alt="OQ722313 1_BaLT_1_picorna-like_virus_isolate_RVP4_map" src="https://github.com/user-attachments/assets/613b67a1-7e3c-40ae-b0be-944b8a9aa1a4" />
-<img width="1033" height="181" alt="Test_set_map" src="https://github.com/user-attachments/assets/d1b62991-61e9-4d24-991a-88d9d0f28b88" />
+<img width="1034" height="169" alt="Test_set_map" src="https://github.com/user-attachments/assets/324a3215-2c76-46cc-a58c-2ae54799d659" />
 <img width="1031" height="233" alt="Lake Baikal virophage 2 isolate BVP1_map" src="https://github.com/user-attachments/assets/26a4f871-1ebf-42ac-b95a-125dca6e3f77" />
 
 
