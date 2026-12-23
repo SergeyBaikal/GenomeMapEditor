@@ -32,14 +32,14 @@ The main window is split into two areas: the **left panel** with controls and th
 <img width="1034" height="169" alt="Test_set_map" src="https://github.com/user-attachments/assets/324a3215-2c76-46cc-a58c-2ae54799d659" />
 <img width="1031" height="233" alt="Lake Baikal virophage 2 isolate BVP1_map" src="https://github.com/user-attachments/assets/26a4f871-1ebf-42ac-b95a-125dca6e3f77" />
 
-
-### Prodigal
+## Getting GBK files
+#### Prodigal
 
 ```bash
 prodigal -i sequences.fasta -f gbk -o Test.gbk -p meta
 ```
 
-### pyrodigal-rv
+#### pyrodigal-rv
 
 ```bash
 pyrodigal-rv -i sequences.fasta -f gbk -o output.gbk
