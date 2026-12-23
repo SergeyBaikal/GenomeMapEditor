@@ -1,0 +1,68 @@
+>Feature gb|OR738445.1|
+139	2778	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46437.1|
+2838	3149	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46438.1|
+3708	3409	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46450.1|
+4138	5499	CDS
+			product	putative minor capsid protein
+			protein_id	gb|WPF46439.1|
+5570	7375	CDS
+			product	putative major capsid protein
+			protein_id	gb|WPF46440.1|
+7459	9210	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46441.1|
+9299	11830	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46442.1|
+11888	13111	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46443.1|
+13178	13987	CDS
+			product	putative packaging ATPase
+			protein_id	gb|WPF46444.1|
+14469	13984	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46451.1|
+14552	15058	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46445.1|
+15109	15366	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46446.1|
+16155	15469	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46452.1|
+16166	16468	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46447.1|
+17313	16909	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46453.1|
+17971	17531	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46454.1|
+18191	18988	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46448.1|
+20863	19181	CDS
+			product	putative cysteine protease
+			protein_id	gb|WPF46455.1|
+21147	20896	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46456.1|
+22147	21203	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46457.1|
+25107	22414	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46458.1|
+25436	25828	CDS
+			product	hypothetical protein
+			protein_id	gb|WPF46449.1|
+
