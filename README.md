@@ -6,7 +6,7 @@ A graphical genome map editor for visualization and annotation of viral genomes.
 The main window is split into two areas: the **left panel** with controls and the **right panel** with the genome map.
 - **Create Manual Genome** — create a genome manually with a specified length and name (no input file required).
 - **Load GBK (Prodigal)** — load a Prodigal GenBank file (`.gbk`) with CDS positions.
-- **Load GBK (pyrodigal-rv)** — load a real GenBank file (`.gbk`) with `LOCUS`/`FEATURES`/`ORIGIN` and CDS positions.
+- **Load GBK (pyrodigal-rv)** — load a pyrodigal-rv GenBank file (`.gbk`) with `LOCUS`/`FEATURES`/`ORIGIN` and CDS positions.
 - **Load NCBI Feature Table** — load an NCBI Feature Table (`.txt`) with CDS positions and `product` annotations.
 - **Save Project** — save the current project to a `.gmp` file (JSON).
 - **Load Project** — load a previously saved project from a `.gmp` file.
