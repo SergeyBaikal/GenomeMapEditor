@@ -33,7 +33,20 @@ The main window is split into two areas: the **left panel** with controls and th
 <img width="1031" height="233" alt="Lake Baikal virophage 2 isolate BVP1_map" src="https://github.com/user-attachments/assets/26a4f871-1ebf-42ac-b95a-125dca6e3f77" />
 
 
-> **Note:** The viral genomes used in these examples were obtained in my own studies published in the articles below. I use them here to demonstrate the program's features.
+### Prodigal
+
+```bash
+prodigal -i sequences.fasta -f gbk -o Test.gbk -p meta
+```
+
+### pyrodigal-rv
+
+```bash
+pyrodigal-rv -i sequences.fasta -f gbk -o output.gbk
+```
+
+
+> **Note:** The viral genomes used in these examples were obtained in my own studies published in the articles below. I use them here to demonstrate the program's features.  
 > Potapov, S.A.; Belykh, O.I. Virophages Found in Viromes from Lake Baikal. *Biomolecules* **2023**, *13*, 1773. https://doi.org/10.3390/biom13121773  
 > Potapov, S.; Gorshkova, A.; Krasnopeev, A.; Podlesnaya, G.; Tikhonova, I.; Suslova, M.; Kwon, D.; Patrushev, M.; Drucker, V.; Belykh, O. RNA-Seq Virus Fraction in Lake Baikal and Treated Wastewaters. *Int. J. Mol. Sci.* **2023**, *24*, 12049. https://doi.org/10.3390/ijms241512049
 
